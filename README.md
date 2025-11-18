@@ -1,7 +1,7 @@
 # Hi there, I'm Muiz Ajeola Bello 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muizbello&color=blueviolet)
-[![GitHub followers](https://img.shields.io/github/followers/muizbello?label=Followers&style=social)](https://github.com/yourusername)
+[![GitHub followers](https://img.shields.io/github/followers/muizbello?label=Followers&style=social)](https://github.com/muizbello)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/muiz-bello)
 
 ## 👨‍💻 About Me
